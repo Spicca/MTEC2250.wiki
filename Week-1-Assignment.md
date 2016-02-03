@@ -1,4 +1,5 @@
 Potential Product Idea:
+
 Who?:
 What?:
 Where?:
@@ -7,6 +8,7 @@ Why?:
 How?:
 
 Potential Product Idea:
+
 Who?:
 What?:
 Where?:
@@ -15,6 +17,7 @@ Why?:
 How?:
 
 Fantasy Product Idea:
+
 Who?:
 What?:
 Where?:
