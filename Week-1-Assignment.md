@@ -1,5 +1,7 @@
 ## Potential Product Idea:
 
+https://github.com/Spicca/MTEC2250/blob/master/wwwwhworksheet1.pdf
+
 Who?:
 
 What?:
@@ -14,6 +16,8 @@ How?:
 
 ## Potential Product Idea:
 
+https://github.com/Spicca/MTEC2250/blob/master/wwwwhworksheet2.pdf
+
 Who?:
 
 What?:
@@ -27,6 +31,8 @@ Why?:
 How?:
 
 ## Fantasy Product Idea:
+
+https://github.com/Spicca/MTEC2250/blob/master/wwwwhworksheet3.pdf
 
 Who?:
 
