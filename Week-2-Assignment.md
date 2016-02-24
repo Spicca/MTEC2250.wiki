@@ -20,12 +20,12 @@ L: 4.5"
 W: 3.5"
 H: .25"-.5"
 
-Hardware Needed:
--Arduino(nano/regular)
--SD Card reader
--USB to SD Card
--Hall/effect monitor
--On/Off Switch
+    Hardware Needed:
+    -Arduino(nano/regular)
+    -SD Card reader
+    -USB to SD Card
+    -Hall/effect monitor
+    -On/Off Switch
          
       Maybe Needed:
         -Speaker/Mic
