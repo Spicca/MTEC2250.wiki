@@ -2,7 +2,7 @@
 
 
 PICTURES:
-https://github.com/Spicca/MTEC2250/blob/master/3%20switch%203%20LED.zip
+https://github.com/Spicca/MTEC2250/tree/master/3%20switch%203%20LED
 
 
 int ledPin = 8;
