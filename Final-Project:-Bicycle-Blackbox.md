@@ -25,6 +25,8 @@ Something I hope to improve upon for future versions of the bicycle blackbox, wo
 
 https://github.com/Spicca/MTEC2250/blob/master/wwwwhworksheet2.pdf
 
+https://github.com/Spicca/MTEC2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.28.35%20AM.png
+
 **Arduino Code:**
 
 https://github.com/Spicca/MTEC2250/blob/master/BicycleBlackboxCode.txt
@@ -32,3 +34,7 @@ https://github.com/Spicca/MTEC2250/blob/master/BicycleBlackboxCode.txt
 **3D printed parts:**
 
 https://github.com/Spicca/MTEC2250/blob/master/Screen%20Shot%202016-03-21%20at%2011.34.40%20AM.png
+
+**Code Plan:**
+
+https://github.com/Spicca/MTEC2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.26.54%20AM.png
