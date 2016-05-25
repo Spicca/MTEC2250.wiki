@@ -14,7 +14,7 @@ https://github.com/Spicca/MTEC2250/blob/master/BicycleBlackboxPowerpoint.pdf
 
 https://github.com/Spicca/MTEC2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.26.54%20AM.png
 
-**Uses:**
+**Intended Users:**
 * Casual riders
 * Commuter riders
 * Professional riders
