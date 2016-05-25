@@ -21,7 +21,7 @@ https://github.com/Spicca/MTEC2250/blob/master/Screen%20Shot%202016-05-25%20at%2
 **Components Used:**
 * 1 3D printed blackbox (OnShape)
 * 1 3D printed lid for the blackbox (OnShape)
-* 1 Arduino
+* 1 Arduino Uno
 * 1 9v battery for power
 * 1 LED array to replace riders light
 * 1 SD Card shield 
