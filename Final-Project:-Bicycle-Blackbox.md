@@ -1,3 +1,11 @@
+**Initial Project Ideas:**
+
+https://github.com/Spicca/MTEC2250/blob/master/wwwwhworksheet2.pdf
+
+https://github.com/Spicca/MTEC2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.28.35%20AM.png
+
+https://github.com/Spicca/MTEC2250/blob/master/BicycleBlackboxPowerpoint.pdf
+
 **Summary:**
 For my final project, I wanted to create a product that attaches to a bicycle that would allow the rider to record any instance of an accident. The bicycle blackbox uses an accelerometer and gyroscope to judge whether or not the rider is in a situation of danger, that is, any sign that the bike may have tipped, accelerated, or decelerated during the ride. Once an instance of an accident is found, the blackbox would tell the Arduino to record the data onto a standard SD card. The SD card could be used later for information on an accident report such as a police report. This project was motivated by a car crash I was in, where the police report recorded had the wrong information. I decided to add a backlight to the product to replace the space that a bicyclist would normally place their indication light for other vehicles. The LED array added is customizable and includes several frames to notify vehicles around the bicyclist of their presence, especially in a night time setting.  
 
@@ -21,13 +29,6 @@ Many of the issues that arose with building this project involved sizing in the 
 **Future Expansion/Improvement:**
 Something I hope to improve upon for future versions of the bicycle blackbox, would be to secure the casing to allow for extreme impact, allowing for protection for the arduino and components inside. I would also like to scale down the box and optimize the space to make it both smaller and lighter for the rider and cope with the limited space available on the bike. With optimizing the size, I would ensure that external pieces, like the SD card reader, would meet with the boxes allocated spaces. This problem was noticed with the initial print of the 3D part. Adding more features like an on-switch to the 9v battery supply and visual assurance like an LCD screen for the rider is not needed, but would improve the usability of the product for the rider to be able to see if the micro controller is working correctly rather than finding out after the fact.  
 
-**Initial Project Ideas:**
-
-https://github.com/Spicca/MTEC2250/blob/master/wwwwhworksheet2.pdf
-
-https://github.com/Spicca/MTEC2250/blob/master/Screen%20Shot%202016-05-25%20at%2012.28.35%20AM.png
-
-https://github.com/Spicca/MTEC2250/blob/master/BicycleBlackboxPowerpoint.pdf
 
 **Arduino Code:**
 
